@@ -1,13 +1,30 @@
 {
   "name": "forgejo-ai-connect",
-  "version": "1.1.0",
-  "description": "Forgejo AI Connect — 31 read tools: repos (5), issues (5), pull requests (5), users/orgs (4), commits/branches (3), releases/wikis (3), labels/milestones/notifications (3), search + files (3). Compatible with Gitea v1 API. Combined with Pro (25) = 56 tools per Plugin Tool Coverage Standard v1.",
+  "version": "2.0.0",
+  "description": "Forgejo AI Connect — Goldnat Servio sidecar for Forgejo 17.x: 97 read tools over the REST API — repositories, files, git tree / blobs / refs, commits + diffs, compare, CI statuses, issues (comments, timeline, reactions, attachments, dependencies, time tracking), pull requests (files, commits, reviews, inline comments, diff), releases + assets, wiki, packages, notifications, Forgejo Actions (runs, tasks, jobs, logs, artifacts, runners, secret names, variables), teams, collaborators, webhooks, branch protection. OAuth 2 + PKCE via servio-sidecar-kit; every path segment validated.",
   "main": "src/index.js",
-  "scripts": { "start": "node src/index.js" },
-  "keywords": ["forgejo", "git", "ai", "mcp", "servio"],
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test test/*.test.js"
+  },
+  "keywords": [
+    "forgejo",
+    "git",
+    "ai",
+    "mcp",
+    "servio"
+  ],
   "author": "Gold Technology",
   "license": "MIT",
-  "repository": { "type": "git", "url": "https://github.com/chgold/forgejo-ai-connect.git" },
-  "engines": { "node": ">=18" },
-  "dependencies": { "express": "^4.19.2", "node-fetch": "^2.7.0" }
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/chgold/forgejo-ai-connect.git"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "node-fetch": "^2.7.0"
+  }
 }
